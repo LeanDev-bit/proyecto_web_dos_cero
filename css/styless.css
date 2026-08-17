@@ -14,3 +14,54 @@ body{
     text-align: center;
     box-shadow: rgba(0, 0, 0, 0.1);
 }
+.card{
+    background:rgb(61, 164, 223) ;
+    padding: 30px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 450px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    animation: fadeIn 0.8s ease-in-out;
+
+}
+.btn-group{
+    margin-top: 40px;
+    display: flex;
+    gap: 20px;
+}
+.btn.primario{
+    background: #f17806;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+.btn.secundario:hover {
+    background: #0616f1;
+}
+.btn.primario:hover{
+    background: #0022e0;
+}
+.btn.secundario{
+    background: #f16406;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+input{
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #20c5ca;
+    margin-bottom: 20px;
+}
+input:focus{
+    outline: none;
+    border-color: #f17806;
+    box-shadow: 0 0 5px rgba(241, 120, 6, 0.5);
+}
