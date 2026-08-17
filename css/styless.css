@@ -1,0 +1,16 @@
+body{
+    font-family: 'Courier New', Courier, monospace;
+    background: linear-gradient(135deg, #45a9c7, #f17806);
+    margin: 0;
+    padding: 0;
+    color: beige;
+
+}
+
+.header{
+    background: #45a9c7;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    box-shadow: rgba(0, 0, 0, 0.1);
+}
