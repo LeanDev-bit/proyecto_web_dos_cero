@@ -83,9 +83,9 @@ input:focus{
     }
 }
 .footer{
-    background: black;
+    background: rgba(5, 9, 49, 0.781);
     color: white;
     text-align: center;
     padding: 20px;
-
+    margin-top: 40px;
 }
