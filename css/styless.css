@@ -29,13 +29,21 @@ body{
     display: flex;
     gap: 20px;
 }
+.btn{
+    flex: 1;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+
+}
 .btn.primario{
     background: #f17806;
     color: white;
     border: none;
     padding: 12px 24px;
     border-radius: 8px;
-    cursor: pointer;
     transition: background 0.3s ease;
 }
 .btn.secundario:hover {
@@ -50,18 +58,34 @@ body{
     border: none;
     padding: 12px 24px;
     border-radius: 8px;
-    cursor: pointer;
     transition: background 0.3s ease;
 }
 input{
-    width: 100%;
+    width: 300px;
     padding: 12px;
     border-radius: 8px;
     border: 1px solid #20c5ca;
-    margin-bottom: 20px;
+    margin-bottom: 20px; /* editar para la tarea */
 }
 input:focus{
     outline: none;
     border-color: #f17806;
     box-shadow: 0 0 5px rgba(241, 120, 6, 0.5);
+}
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.footer{
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+
 }
